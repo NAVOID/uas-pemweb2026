@@ -1,0 +1,15 @@
+@extends('layouts.layouts')
+
+@section('content')
+@include('partials.preloader')
+@include('partials.header')
+@include('partials.slider')
+@include('partials.about')
+@include('partials.service')
+@include('partials.team')
+@include('partials.pricing')
+@include('partials.gallery')
+@include('partials.cut')
+@include('partials.blog')
+@include('partials.footer')
+@endsection
